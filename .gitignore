@@ -1,0 +1,9 @@
+_not_in_use/
+_export/
+_documentation/
+_backup/
+__pycache__/
+gas_sensor_data/
+
+.venv/
+*.pyc
